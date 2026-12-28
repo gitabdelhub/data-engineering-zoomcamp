@@ -22,19 +22,25 @@ cohorts:
     content: cohorts/2022
     legacy: true
 description: |
-  Data Engineering Zoomcamp is a free, intensive course that takes you from data engineering fundamentals to building production-grade data pipelines with industry-standard tools. No previous data engineering experience is required.
+  Data Engineering Zoomcamp is a free course that takes you from data engineering basics to building your own data pipelines. You don't need previous data engineering experience.
 
-  The course runs for twelve weeks: seven weeks of modules covering containerization and infrastructure as code, workflow orchestration, data warehousing, analytics engineering, agentic data platforms, batch processing, and streaming, followed by five weeks for the final project, with two submission attempts and a week of peer review after each. Each module has video lectures, reading material, and a homework assignment.
-outcome: Build production-grade data pipelines with industry-standard tools, starting from data engineering fundamentals.
-starting_point: You are new to data engineering and want to understand how production data pipelines fit together.
+  The course runs for twelve weeks. You start with Python and SQL, ingestion, and workflow orchestration. Then you move on to warehouses and lakehouses, analytics engineering, AI data platforms, and running pipelines in production.
+
+  You get two attempts to submit the final project, with a week of peer review after each one. You can also take optional workshops on Spark, streaming with Kafka and Flink, Iceberg/Polaris, and Terraform/cloud.
+outcome: Learn data engineering from scratch and build pipelines that move data from sources to a warehouse.
+starting_point: You're new to data engineering and want to understand how production data pipelines fit together.
+project_summary: |-
+  By the end of the course you build your own end-to-end data pipeline. Pick a dataset that interests you, any except the NYC taxi data used in the modules. Load it into a data lake in batch or as a stream, move it into a data warehouse and transform it there. Then show the results on a dashboard with at least two tiles. You can use the tools from the course or alternatives you prefer.
+
+  Other participants score your project on seven criteria. They check the problem description, the cloud setup and infrastructure as code, and data ingestion. They also check the data warehouse, the transformations, the dashboard and how easy the project is to reproduce. To complete the project, you also review three of your peers' projects. You get two attempts: if you miss the first deadline or don't pass, submit again in the second.
 prerequisites: You can write Python and SQL, use the command line, and have some Docker familiarity.
 progression:
-  - heading: I can write code, but the pipeline is still a black box
-    description: I want to understand how data moves from a source into a dependable analytical system.
-  - heading: I connect every stage of the data journey
-    description: I practice ingestion, orchestration, warehousing, analytics engineering, batch processing, and streaming.
-  - heading: I ship a production-grade data pipeline
-    description: I bring the tools together in a final project that takes data from ingestion to useful output.
+  - heading: Start with Python and SQL
+    description: You can write Python scripts and SQL queries. You'll use both to move data between systems.
+  - heading: Build a data pipeline
+    description: Schedule data imports, load a warehouse and transform the data for analysis.
+  - heading: Present your project
+    description: Choose a dataset and build a pipeline that feeds a dashboard. Your peers review your work.
 urls:
   repository: https://github.com/DataTalksClub/data-engineering-zoomcamp
   docs: https://datatalks.club/docs/courses/data-engineering-zoomcamp/
@@ -46,12 +52,30 @@ instructors:
     url: https://linkedin.com/in/agrigorev
   - name: Michael Shoemaker
     url: https://www.linkedin.com/in/michaelshoemaker1/
-  - name: Will Russell
-    url: https://www.linkedin.com/in/wrussell1999/
-  - name: Anna Geller
-    url: https://www.linkedin.com/in/anna-geller-12a86811a/
   - name: Juan Manuel Perafan
     url: https://www.linkedin.com/in/jmperafan/
   - name: Arsalan Noorafkan
     url: https://www.linkedin.com/in/arsalan0/
 weekly_commitment: Free. Plan for 10 to 15 hours a week during the cohort.
+syllabus:
+  - title: "Module 1: Building Data Pipelines"
+    slug: 01-python-sql-ingestion
+    summary: "Ingest 2026 NYC Taxi data locally with Python and DuckDB, write analytical SQL, load API sources, validate raw data, and manage reproducible environments with Git and uv."
+  - title: "Module 2: Workflow Orchestration"
+    slug: 02-workflow-orchestration
+    summary: "Build, schedule, retry, backfill, and debug local-first data workflows using an orchestrator of your choice."
+  - title: "Module 3: Warehouses and Lakehouses"
+    slug: 03-warehouses-lakehouses
+    summary: "Understand analytical storage architectures, query Parquet efficiently, manage object storage access and cost, and work with Iceberg tables, snapshots, and catalogs."
+  - title: "Module 4: Analytics Engineering"
+    slug: 04-analytics-engineering
+    summary: "Transform, model, test, and document local DuckDB analytical datasets with dbt Core, dimensional modeling, model contracts, and AI-assisted guardrails."
+  - title: "Module 5: AI Data Platform"
+    slug: 05-ai-data-platform
+    summary: "Build unified data pipelines with Bruin, track asset lineage, diagnose failures with AI agents, validate agent-proposed changes, and publish trusted data for AI consumers."
+  - title: "Module 6: Shipping and Operating Data Pipelines"
+    slug: 06-shipping-operating-pipelines
+    summary: "Package data pipelines in Docker, test changes in CI, deploy scheduled jobs, and monitor and recover from production failures."
+  - title: "Final Project"
+    project: project-attempt-1
+    summary: "Apply the course concepts in a real-world scenario and get feedback through peer review."
